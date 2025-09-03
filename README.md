@@ -1,4 +1,4 @@
-# TDD Starter Project
+# Demo Backend
 A Ruby TDD starter Project
 
 ## Setup
